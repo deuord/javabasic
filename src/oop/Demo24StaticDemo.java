@@ -16,9 +16,11 @@ package oop;
  *   - main 方法就是 static 的，所以它里面不能直接调非静态方法
  *   - 静态字段被所有实例共享，改一处全变（多线程下还有可见性问题）
  */
-public class Demo24StaticDemo {
+public class
+Demo24StaticDemo {
 
     public static void main(String[] args) {
+
         // TODO 在这里写你的练习
     }
 }
