@@ -1,7 +1,0 @@
-package phone;
-
-public class SecondGenerationPhone extends FirstGenerationPhone {
-    public void message(){
-        System.out.println("发短信");
-    }
-}

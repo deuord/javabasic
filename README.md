@@ -28,9 +28,10 @@ src/
 │   ├── Demo13ArrayTraverse.java    遍历数组（求和、最大最小、反转）
 │   ├── Demo14ArraySort.java        数组排序（Arrays.sort、冒泡、降序、二分）
 │   ├── Demo15MultiDimArray.java    多维数组（二维、不规则）
-│   └── Demo16CommandLineArgs.java  命令行参数
+│   ├── Demo16CommandLineArgs.java  命令行参数
+│   └── ArraySearchDemo.java        查找数字（原 array/test/test.java）
 │
-├── oop/                       17–30  面向对象编程
+├── oop/                       17–30  面向对象编程（所有 OOP 练习都在这里）
 │   ├── Demo17MethodDemo.java       方法
 │   ├── Demo18ConstructorDemo.java  构造方法
 │   ├── Demo19OverloadDemo.java     方法重载
@@ -44,7 +45,29 @@ src/
 │   ├── Demo27InnerClassDemo.java   内部类
 │   ├── Demo28ClasspathJarDemo.java classpath 和 jar
 │   ├── Demo29ClassVersionDemo.java class 版本
-│   └── Demo30ModuleDemo.java       模块
+│   ├── Demo30ModuleDemo.java       模块
+│   ├── ArrayUtil.java              数组工具类（static + private 构造）
+│   ├── method/                     方法练习（非空数组、重载）
+│   ├── encapsulation/              封装练习（Student + Test，原 privat/）
+│   ├── member/                     this/super/就近原则
+│   ├── inherit/                    继承树：智能设备 → 手机/电脑
+│   ├── polymorphic/                多态：注册不同身份的用户
+│   ├── staticdemo/                 static 字段演示
+│   ├── override/                   方法重写：三代手机
+│   ├── payment/                    支付打折（原 SmartDevice/）
+│   ├── alloop/                     综合继承树
+│   ├── interfaces/                 接口练习：动物游泳、常量接口（原 interfaction/）
+│   ├── athlete/                    运动员与教练：继承+重写+接口能力+多态（原 test/）
+│   ├── animal/                     猫狗动物：抽象类练习（从 mini/ 拆出）
+│   │   ├── Animal/Cat/Dog.java         抽象类 + 两个子类
+│   │   └── Test.java                   main（可运行）
+│   └── shop/                       抽象类 + 接口实战：迷你收银系统（从 mini/ 拆出）
+│       ├── PayChannel.java             接口（支付能力）
+│       ├── WechatPay/AlipayPay/CardPay.java  三个实现
+│       ├── Discount.java                抽象类（优惠骨架 + 模板方法）
+│       ├── FullReduction/PercentOff/NoDiscount.java 三个子类
+│       ├── Order.java                   面向接口编程的核心类
+│       └── MiniShop.java                main（可运行）
 │
 ├── core/                      31–40  Java 核心类
 │   ├── Demo31StringEncodingDemo.java   字符串和编码
@@ -58,8 +81,9 @@ src/
 │   ├── Demo39BigDecimalDemo.java       大十进制
 │   └── Demo40CommonToolsDemo.java      常用工具类
 │
-└── game/
-    └── SnakeGame.java           贪吃蛇（Swing，包名 game）
+├── game/
+│   └── SnakeGame.java           贪吃蛇（Swing，包名 game）
+└── （src 根下仅剩 basic/control/array/oop/core/game 六个包）
 ```
 
 ## 01–16 是完整示例，17–40 是待填的骨架
