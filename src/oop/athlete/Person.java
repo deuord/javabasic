@@ -1,6 +1,7 @@
 package oop.athlete;
 
-public class Person {
+//因为外界直接创建人的对象是没意义的、所以person写为抽象的
+public abstract class Person {
     private String name;
     private int age;
 

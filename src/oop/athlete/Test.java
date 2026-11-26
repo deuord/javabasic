@@ -17,9 +17,11 @@ public class Test {
         pp.speak();                 // 接口 default 方法，实现类自动拥有
         System.out.println(pp.getName() + " / " + pp.getAge());
 
-        // 2. 带参构造一步到位（注意 Person 的构造参数是 age, name）
-        System.out.println("\n=== 2. 带参构造 ===");
-        Person coach = new Person(35, "教练");
+        // 2. 父类引用指向子类对象（多态）+ 带参构造的复用
+        System.out.println("\n=== 2. 父类引用指向子类对象 ===");
+        Person coach = new BasketballTeacher();   // 抽象父类变量装具体子类对象
+        coach.setAge(35);
+        coach.setName("教练");
         System.out.println(coach.getName() + " / " + coach.getAge());
 
         // 3. 重写：同样是运动员/教练，练的项目不同
